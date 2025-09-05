@@ -1,0 +1,15 @@
+{
+  "name": "forty_seven",
+  "version": "1.0.0",
+  "description": "Returns if number is 47",
+  "license": "ISC",
+  "author": "Boxy",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  }
+}
